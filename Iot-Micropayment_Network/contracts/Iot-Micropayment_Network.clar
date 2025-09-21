@@ -47,7 +47,6 @@
   principal
   uint
 )
-
 ;; Transaction history for auditing
 (define-map transaction-log
   {device: principal, nonce: uint}
