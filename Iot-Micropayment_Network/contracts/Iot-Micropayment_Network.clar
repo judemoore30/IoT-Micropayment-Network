@@ -301,7 +301,6 @@
 )
 
 ;; Admin functions
-
 ;; Update network fee rate (only contract owner)
 (define-public (set-network-fee-rate (new-rate uint))
   (begin
