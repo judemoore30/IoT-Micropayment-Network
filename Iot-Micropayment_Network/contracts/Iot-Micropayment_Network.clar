@@ -230,7 +230,6 @@
     (ok amount)
   )
 )
-
 ;; Close payment channel
 (define-public (close-payment-channel (channel-id uint))
   (let
