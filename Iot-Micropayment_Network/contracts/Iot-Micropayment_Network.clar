@@ -29,7 +29,6 @@
     total-transactions: uint
   }
 )
-
 ;; Payment channels between devices
 (define-map payment-channels
   uint ;; channel-id
