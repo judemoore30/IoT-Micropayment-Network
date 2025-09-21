@@ -42,7 +42,6 @@
     last-update: uint
   }
 )
-
 ;; Device balances for micropayments
 (define-map device-balances
   principal
