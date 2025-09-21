@@ -135,7 +135,6 @@
     (ok amount)
   )
 )
-
 ;; Withdraw funds from device balance
 (define-public (withdraw-funds (amount uint))
   (let
