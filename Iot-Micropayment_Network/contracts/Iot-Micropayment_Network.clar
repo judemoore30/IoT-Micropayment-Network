@@ -280,7 +280,6 @@
     (get nonce payment)
   )
 )
-
 ;; Update device statistics
 (define-private (update-device-stats (device principal))
   (match (map-get? devices device)
