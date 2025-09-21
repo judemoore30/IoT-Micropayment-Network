@@ -105,7 +105,6 @@
 )
 
 ;; Public functions
-
 ;; Register IoT device
 (define-public (register-device (device-type (string-ascii 32)))
   (let
