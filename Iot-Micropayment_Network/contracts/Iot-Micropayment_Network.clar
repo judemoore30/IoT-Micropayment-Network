@@ -272,7 +272,6 @@
 )
 
 ;; Private functions
-
 ;; Process single payment in batch
 (define-private (process-single-payment (payment {channel-id: uint, amount: uint, nonce: uint}))
   (execute-micropayment 
