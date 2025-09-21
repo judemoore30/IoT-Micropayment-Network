@@ -121,7 +121,6 @@
     (ok true)
   )
 )
-
 ;; Deposit funds to device balance
 (define-public (deposit-funds (amount uint))
   (let
