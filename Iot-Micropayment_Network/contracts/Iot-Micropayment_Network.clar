@@ -150,7 +150,6 @@
     (ok amount)
   )
 )
-
 ;; Open payment channel between two devices
 (define-public (open-payment-channel (payee principal) (initial-balance uint))
   (let
