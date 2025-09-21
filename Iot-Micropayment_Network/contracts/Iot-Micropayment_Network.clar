@@ -260,7 +260,6 @@
     (ok remaining-balance)
   )
 )
-
 ;; Batch micropayment for IoT sensors
 (define-public (batch-micropayment (payments (list 10 {channel-id: uint, amount: uint, nonce: uint})))
   (let
