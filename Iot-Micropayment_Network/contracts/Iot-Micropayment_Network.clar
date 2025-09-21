@@ -185,7 +185,6 @@
     (ok channel-id)
   )
 )
-
 ;; Execute micropayment through channel
 (define-public (execute-micropayment (channel-id uint) (amount uint) (new-nonce uint))
   (let
